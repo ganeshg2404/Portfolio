@@ -1,0 +1,2 @@
+Open index.html in a browser or use VS Code Live Server. No installation required.
+Before publishing: replace the initials with your real photo if desired; verify education, skills and certification; replace project concept previews with real screenshots and add public GitHub/demo links; add resume and contact details. The contact form validates input locally but does not send messages. The mockup-derived images are illustrative, not evidence of completed projects. Do not publish private photos or personal contact information without considering privacy.
